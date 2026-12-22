@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Device Report</string>
+    <string name="accessibility_service_description">Lets Device Report send the screen home when a blocked app is opened.</string>
+</resources>
